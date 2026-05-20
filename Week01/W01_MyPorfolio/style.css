@@ -221,6 +221,12 @@ body {
     margin-bottom: 1rem;
 }
 
+.timeline-content .duration {
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
 .timeline-content ul {
     list-style: none;
     padding-left: 0;
@@ -252,6 +258,14 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 2rem;
     max-width: 1000px;
+    margin: 0 auto;
+}
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
@@ -297,6 +311,38 @@ body {
     left: 0;
     color: var(--accent-color);
     font-weight: bold;
+}
+
+.cert-item {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow-md);
+    border-left: 4px solid var(--secondary-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-item:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.cert-item h4 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.cert-item .issuer {
+    color: var(--secondary-color);
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+}
+
+.cert-item .date {
+    color: #64748b;
+    font-size: 0.85rem;
 }
 
 /* =============================================
@@ -460,6 +506,12 @@ body {
 
 .contact-item a:hover {
     color: var(--accent-color);
+}
+
+.contact-item .org {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-top: 0.3rem;
 }
 
 .social-links {
