@@ -322,6 +322,10 @@ body {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+.certs-heading {
+    margin-top: 3rem;
+}
+
 .cert-item:hover {
     transform: translateY(-3px);
     box-shadow: var(--shadow-lg);
