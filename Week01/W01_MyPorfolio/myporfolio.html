@@ -3,46 +3,224 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio_Richard Trần </title>
+    <title>Richard Trần - IT Educator | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>My Portfolio</h1>
-        <nav>
-            <ul>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#projects">Projects</a></li>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Richard Trần</div>
+            <ul class="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-        </nav>
-    </header>
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Hello! I'm Richard Trần, a passionate web developer with a love for creating dynamic and user-friendly websites. I have experience in HTML, CSS, JavaScript, and various web development frameworks. I enjoy learning new technologies and continuously improving my skills.</p>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Richard Trần</h1>
+            <p class="subtitle">Information Technology Educator | Web Developer | Technology Mentor</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
     </section>
-    <section id="projects">
-        <h2>Projects</h2>
-        <ul>
-            <li><a href="project1.html">Project 1</a></li>
-            <li><a href="project2.html">Project 2</a></li>
-            <li><a href="project3.html">Project 3</a></li>
-        </ul>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>As an experienced IT educator, I am passionate about inspiring the next generation of technology professionals. With a strong background in web development and software education, I specialize in teaching programming fundamentals, web technologies, and best practices in software design.</p>
+                <p>My teaching philosophy emphasizes hands-on learning, critical thinking, and real-world application of technical concepts. I strive to create an inclusive and engaging classroom environment where students can explore, experiment, and excel in their technology journey.</p>
+            </div>
+        </div>
     </section>
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>React</li>
-        </ul>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Senior IT Educator</h3>
+                        <p class="company">Education Institute | 2022 - Present</p>
+                        <ul>
+                            <li>Develop and deliver comprehensive IT curriculum covering web development, database management, and software engineering</li>
+                            <li>Mentor students on professional development and career guidance in technology sectors</li>
+                            <li>Design hands-on projects and coding assignments to reinforce theoretical concepts</li>
+                            <li>Evaluate student progress and provide constructive feedback to support learning goals</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Web Development Instructor</h3>
+                        <p class="company">Technical Training Center | 2019 - 2022</p>
+                        <ul>
+                            <li>Taught frontend and backend web development courses to 50+ students annually</li>
+                            <li>Created interactive learning materials and coding tutorials</li>
+                            <li>Facilitated code review sessions and collaborative project work</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
-    <footer id="contact">
-        <h2>Contact</h2>
-        <p>Email: richard.tran@example.com</p>
-        <p>Phone: (123) 456-7890</p>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2>Education & Certifications</h2>
+            <div class="education-grid">
+                <div class="education-item">
+                    <h3>Master of Science in Information Technology</h3>
+                    <p class="school">Vietnam National University</p>
+                    <p class="year">2017 - 2019</p>
+                </div>
+                <div class="education-item">
+                    <h3>Bachelor of Science in Computer Science</h3>
+                    <p class="school">Ho Chi Minh City University of Technology</p>
+                    <p class="year">2013 - 2017</p>
+                </div>
+                <div class="education-item">
+                    <h3>Professional Certifications</h3>
+                    <ul>
+                        <li>Oracle Certified Associate Java Programmer (OCAJP)</li>
+                        <li>AWS Certified Cloud Practitioner</li>
+                        <li>Google Professional Data Engineer</li>
+                        <li>Certified Trainer in Web Accessibility (WCAG)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <ul>
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>C++</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>React & Vue.js</li>
+                        <li>Node.js & Express</li>
+                        <li>RESTful APIs</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Database & Cloud</h3>
+                    <ul>
+                        <li>MySQL & PostgreSQL</li>
+                        <li>MongoDB</li>
+                        <li>AWS Services</li>
+                        <li>Docker & Containerization</li>
+                        <li>Git Version Control</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Teaching & Soft Skills</h3>
+                    <ul>
+                        <li>Curriculum Design</li>
+                        <li>Student Mentoring</li>
+                        <li>Project Management</li>
+                        <li>Technical Writing</li>
+                        <li>Public Speaking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Notable Projects & Initiatives</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Interactive Learning Platform</h3>
+                    <p class="tech-stack">React • Node.js • MongoDB</p>
+                    <p>Developed a web-based platform for students to practice coding exercises with real-time feedback and progress tracking.</p>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Web Development Curriculum</h3>
+                    <p class="tech-stack">Educational Content • Hands-on Labs</p>
+                    <p>Designed comprehensive 12-week curriculum covering modern web development best practices and industry standards.</p>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Open Source Contributions</h3>
+                    <p class="tech-stack">JavaScript • Python • Community</p>
+                    <p>Active contributor to several open-source projects focused on education and accessibility in web development.</p>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Student Portfolio Showcase</h3>
+                    <p class="tech-stack">HTML5 • CSS3 • JavaScript</p>
+                    <p>Created a platform for students to showcase their coursework and capstone projects to potential employers.</p>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="contact-intro">I'm always interested in collaborating on educational projects and mentoring aspiring developers.</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h4>Email</h4>
+                    <a href="mailto:richard.tran@example.com">richard.tran@example.com</a>
+                </div>
+                <div class="contact-item">
+                    <h4>Phone</h4>
+                    <p>(+84) 123-456-7890</p>
+                </div>
+                <div class="contact-item">
+                    <h4>Location</h4>
+                    <p>Ho Chi Minh City, Vietnam</p>
+                </div>
+                <div class="contact-item">
+                    <h4>Social</h4>
+                    <div class="social-links">
+                        <a href="#" title="LinkedIn">LinkedIn</a>
+                        <a href="#" title="GitHub">GitHub</a>
+                        <a href="#" title="Twitter">Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Richard Trần. All rights reserved.</p>
+        </div>
     </footer>
 </body>
 </html>
